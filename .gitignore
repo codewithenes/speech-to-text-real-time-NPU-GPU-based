@@ -1,0 +1,13 @@
+/target/
+/**/*.rs.bk
+*.dll
+*.pdb
+/temp_extract/
+/.idea/
+/.vscode/
+/models/
+/logs/
+/config.json
+/temp/
+/*.wav
+/*.log
